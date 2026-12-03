@@ -32,7 +32,7 @@
 
   const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
   const limitVideoAutoplay = reduceMotion || connection?.saveData || window.matchMedia('(prefers-reduced-data: reduce)').matches;
-  document.querySelectorAll('.vibe-card__video').forEach((video) => {
+  document.querySelectorAll('video.vibe-card__video').forEach((video) => {
     video.preload = 'metadata';
     if (limitVideoAutoplay) {
       video.autoplay = false;
